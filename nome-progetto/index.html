@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/ufc.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>U-F-C</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        font-family: 'Arial', sans-serif;
+      }
+
+      .titolo {
+        background-color: #2505da;
+        padding: 20px;
+        margin-bottom: 35px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #9faf33;
+        margin: 0;
+        font-weight: 900;
+        font-size: 2.5rem;
+        letter-spacing: 3px;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 25px;
+        max-width: 1100px;
+        width: 100%;
+        margin: 0 auto 50px auto;
+        padding: 0 20px;
+      }
+
+      .jolly {
+        position: relative;
+        background-color: #93a018;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #ffffff;
+        height: 360px;
+        border-radius: 16px;
+        padding: 15px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+      }
+
+      .jolly:hover {
+        transform: scale(1.04);
+        box-shadow: 0 10px 25px rgba(218, 12, 12, 0.35);
+      }
+
+      .img2 {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .img2 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: filter 0.3s ease;
+      }
+
+      .jolly:hover .img2 img {
+        filter: blur(8px) brightness(0.4);
+      }
+
+      .scrita {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        text-align: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        pointer-events: none;
+      }
+
+      .jolly:hover .scrita {
+        opacity: 1;
+      }
+
+      .scrita .nome {
+        margin: 0 0 6px 0;
+        color: #ffffff;
+        font-size: 21px;
+        font-weight: 900;
+        text-transform: uppercase;
+        text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+      }
+
+      .scrita p {
+        margin: 0;
+        color: #f1f1f1;
+        font-size: 15px;
+        font-weight: bold;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
+      }
+
+      .scrita .categoria-badge {
+        color: #ffd700;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+
+      .scrita .stato-ritirato {
+        color: #ff4d4d;
+        text-transform: uppercase;
+      }
+
+      .scrita .stato-attivo {
+        color: #4dff88;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="titolo">
+      <h1>U-F-C</h1>
+    </div>
+
+    <div class="container">
+      
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/Demetrious Johnson" alt="Demetrious Johnson" />
+          <div class="scrita">
+            <p class="nome">Demetrious Johnson</p>
+            <p class="categoria-badge">Pesi Mosca (Flyweight)</p>
+            <p>Record: 25-4-1</p>
+            <p>Età: 40 anni</p>
+            <p>Altezza: 160 cm</p>
+            <p>Limite Peso: 56,7 kg (125 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/100324-jose-aldo-backstage-portrait.avif" alt="José Aldo" />
+          <div class="scrita">
+            <p class="nome">José Aldo</p>
+            <p class="categoria-badge">Pesi Gallo (Bantamweight)</p>
+            <p>Record: 32-9</p>
+            <p>Età: 40 anni</p>
+            <p>Altezza: 170 cm</p>
+            <p>Limite Peso: 61,2 kg (135 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/conor megregor" alt="Conor McGregor" />
+          <div class="scrita">
+            <p class="nome">Conor McGregor</p>
+            <p class="categoria-badge">Pesi Piuma / Leggeri</p>
+            <p>Record: 22-6</p>
+            <p>Età: 38 anni</p>
+            <p>Altezza: 175 cm</p>
+            <p>Limite Peso: 65,8 kg (145 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PESI LEGGERI -->
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/kabib" alt="Khabib Nurmagomedov" />
+          <div class="scrita">
+            <p class="nome">Khabib Nurmagomedov</p>
+            <p class="categoria-badge">Pesi Leggeri (Lightweight)</p>
+            <p>Record: 29-0</p>
+            <p>Età: 38 anni</p>
+            <p>Altezza: 178 cm</p>
+            <p>Limite Peso: 70,3 kg (155 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/ilia topuria" alt="Ilia Topuria" />
+          <div class="scrita">
+            <p class="nome">Ilia Topuria</p>
+            <p class="categoria-badge">Pesi Leggeri (Lightweight)</p>
+            <p>Record: 17-0</p>
+            <p>Età: 29 anni</p>
+            <p>Altezza: 170 cm</p>
+            <p>Limite Peso: 70,3 kg (155 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/charles oliveira" alt="Charles Oliveira" />
+          <div class="scrita">
+            <p class="nome">Charles Oliveira</p>
+            <p class="categoria-badge">Pesi Leggeri (Lightweight)</p>
+            <p>Record: 35-11 (1 NC)</p>
+            <p>Età: 37 anni</p>
+            <p>Altezza: 178 cm</p>
+            <p>Limite Peso: 70,3 kg (155 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PESI WELTER -->
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/islam makhachev" alt="Islam Makhachev" />
+          <div class="scrita">
+            <p class="nome">Islam Makhachev</p>
+            <p class="categoria-badge">Pesi Welter (Welterweight)</p>
+            <p>Record: 27-1</p>
+            <p>Età: 35 anni</p>
+            <p>Altezza: 178 cm</p>
+            <p>Limite Peso: 77,1 kg (170 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/george st pierre" alt="Georges St-Pierre" />
+          <div class="scrita">
+            <p class="nome">Georges St-Pierre</p>
+            <p class="categoria-badge">Pesi Welter (Welterweight)</p>
+            <p>Record: 26-2</p>
+            <p>Età: 45 anni</p>
+            <p>Altezza: 178 cm</p>
+            <p>Limite Peso: 77,1 kg (170 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PESI MEDI -->
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/Anderson Silva" alt="Anderson Silva" />
+          <div class="scrita">
+            <p class="nome">Anderson Silva</p>
+            <p class="categoria-badge">Pesi Medi (Middleweight)</p>
+            <p>Record: 34-11 (1 NC)</p>
+            <p>Età: 51 anni</p>
+            <p>Altezza: 188 cm</p>
+            <p>Limite Peso: 83,9 kg (185 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/khamzat chimaev" alt="Khamzat Chimaev" />
+          <div class="scrita">
+            <p class="nome">Khamzat Chimaev</p>
+            <p class="categoria-badge">Pesi Medi (Middleweight)</p>
+            <p>Record: 15-0</p>
+            <p>Età: 32 anni</p>
+            <p>Altezza: 188 cm</p>
+            <p>Limite Peso: 83,9 kg (185 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PESI MASSIMI -->
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/alex pereira" alt="Alex Pereira" />
+          <div class="scrita">
+            <p class="nome">Alex Pereira</p>
+            <p class="categoria-badge">Pesi Massimi (Heavyweight)</p>
+            <p>Record: 13-3</p>
+            <p>Età: 39 anni</p>
+            <p>Altezza: 193 cm</p>
+            <p>Limite Peso: 120,2 kg (265 lb)</p>
+            <p class="stato-attivo">Stato: Attivo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/jon-jones" alt="Jon Jones" />
+          <div class="scrita">
+            <p class="nome">Jon Jones</p>
+            <p class="categoria-badge">Pesi Massimi (Heavyweight)</p>
+            <p>Record: 28-1 (1 NC)</p>
+            <p>Età: 39 anni</p>
+            <p>Altezza: 193 cm</p>
+            <p>Limite Peso: 120,2 kg (265 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="jolly">
+        <div class="img2">
+          <img src="/lottatori/daiel cornier" alt="Daniel Cormier" />
+          <div class="scrita">
+            <p class="nome">Daniel Cormier</p>
+            <p class="categoria-badge">Pesi Massimi (Heavyweight)</p>
+            <p>Record: 22-3 (1 NC)</p>
+            <p>Età: 47 anni</p>
+            <p>Altezza: 180 cm</p>
+            <p>Limite Peso: 120,2 kg (265 lb)</p>
+            <p class="stato-ritirato">Stato: Ritirato</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
